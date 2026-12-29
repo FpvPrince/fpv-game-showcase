@@ -2,7 +2,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="cover-light.svg"><img src="cover.svg" width="100%" alt="FPV Game"></picture></p>
 
-**Unreal Engine · В разработке · In development** &nbsp; / &nbsp; Claude
+**Unreal Engine · В разработке · In development**
 
 Звено самолётов идёт над рекой. Из кабины пилота видны вспышки выстрелов и дым над лесом. Внизу по долине движутся танки.
 
@@ -14,7 +14,7 @@ Follow a flight of aircraft down the river, watch a dogfight from the cockpit, t
 
 ### Обзор и управление · Reading the battlefield
 
-Река связывает три ракурса. С высоты видно построение самолётов, из кабины — направление полёта и приборы, с земли — маршрут техники. В коротком фрагменте ниже виден переход от горизонта к улицам деревни.
+Река связывает три ракурса. С высоты видно построение самолётов, из кабины - направление полёта и приборы, с земли - маршрут техники. В коротком фрагменте ниже виден переход от горизонта к улицам деревни.
 
 The river connects three perspectives. The aerial view shows the formation, the cockpit frames the flight path and instruments, and the ground view follows a vehicle along the valley.
 
