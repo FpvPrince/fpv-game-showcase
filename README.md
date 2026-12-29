@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/axiom-rite.svg" width="100%" alt="AXIOM RITE / FPV Game"></p>
+
 [← ISHARADJA](https://github.com/FpvPrince) &nbsp; · &nbsp; [Другая игра / Next game](https://github.com/FpvPrince/moonfallen-sovereigns-showcase)
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="cover-light.svg"><img src="cover.svg" width="100%" alt="FPV Game"></picture></p>
@@ -37,3 +39,7 @@ The river connects three perspectives. The aerial view shows the formation, the 
 ### Танковый рейд · Tank raid
 
 ![Танковый рейд · Tank raid](3.jpg)
+
+---
+
+<p align="center"><a href="https://github.com/FpvPrince">ISHARADJA</a> &nbsp; / &nbsp; <a href="https://datadiver-ru.github.io/">AXIOM RITE</a> &nbsp; / &nbsp; <a href="mailto:isharadja69@gmail.com">isharadja69@gmail.com</a></p>
